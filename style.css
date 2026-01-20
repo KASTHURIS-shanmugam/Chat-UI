@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #e5e7eb;
+    height: 100vh;
+}
+
+/* App Layout */
+.app {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 300px;
+    background: #ffffff;
+    border-right: 1px solid #ddd;
+}
+
+.sidebar-header {
+    padding: 20px;
+    background: #4f46e5;
+    color: white;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.contact:hover {
+    background: #f3f4f6;
+}
+
+.contact.active {
+    background: #eef2ff;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    background: #c7d2fe;
+    border-radius: 50%;
+    margin-right: 12px;
+}
+
+.contact-info h4 {
+    margin-bottom: 4px;
+    color: #111827;
+}
+
+.contact-info p {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+/* Chat Window */
+.chat-window {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.chat-header {
+    background: #4f46e5;
+    color: white;
+    padding: 15px;
+}
+
+.chat-user {
+    display: flex;
+    align-items: center;
+}
+
+.chat-user h3 {
+    margin-left: 10px;
+}
+
+/* Body */
+.chat-body {
+    flex: 1;
+    padding: 20px;
+    background: #f9fafb;
+    overflow-y: auto;
+}
+
+.message {
+    max-width: 60%;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 18px;
+    font-size: 14px;
+}
+
+.received {
+    background: #e5e7eb;
+    align-self: flex-start;
+    border-bottom-left-radius: 0;
+}
+
+.sent {
+    background: #4f46e5;
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 0;
+}
+
+/* Footer */
+.chat-footer {
+    display: flex;
+    padding: 12px;
+    border-top: 1px solid #ddd;
+    background: #ffffff;
+}
+
+.chat-footer input {
+    flex: 1;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.chat-footer button {
+    margin-left: 10px;
+    padding: 10px 20px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.chat-footer button:hover {
+    background: #4338ca;
+}
